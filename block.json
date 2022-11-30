@@ -39,10 +39,23 @@
 			"type": "boolean",
 			"default": false
 		},
+		"isUpIcon": {
+			"type": "boolean",
+			"default": false
+		},
 		"icon": {
 			"type": "object",
 			"default": {
 				"class": "fa fa-paper-plane"
+			}
+		},
+		"upIcon": {
+			"type": "object",
+			"default": {
+				"id": null,
+				"url": "",
+				"alt": "",
+				"title": ""
 			}
 		},
 		"type": {

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Button Block
  * Description: Implement multi-functional button
- * Version: 1.0.2
+ * Version: 1.0.3
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BTN_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.2' );
+define( 'BTN_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.3' );
 define( 'BTN_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Button Block
@@ -28,7 +28,7 @@ class BTNButtonBlock{
 		wp_enqueue_style( 'fontAwesome', BTN_ASSETS_DIR . 'css/fontAwesome.min.css', [], '5.15.4' );
 		wp_enqueue_style( 'aos', BTN_ASSETS_DIR . 'css/aos.css', [], '3.0.0' );
 
-		wp_enqueue_script( 'aos', BTN_ASSETS_DIR . 'js/aos.js', [ 'btn-button-editor-script' ], '3.0.0', true );
+		wp_enqueue_script( 'aos', BTN_ASSETS_DIR . 'js/aos.js', [], '3.0.0', true );
 	}
 
 	function onInit() {

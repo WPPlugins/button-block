@@ -1,5 +1,5 @@
 <?php
 return [
-	'dependencies' => [ 'wp-block-editor', 'wp-element' ],
+	'dependencies' => [ 'react', 'react-dom' ],
 	'version' => BTN_PLUGIN_VERSION
 ];

@@ -78,6 +78,14 @@
 			"type": "number",
 			"default": 0.4
 		},
+		"addID": {
+			"type": "string",
+			"default": ""
+		},
+		"addCSS": {
+			"type": "string",
+			"default": ""
+		},
 		"alignment": {
 			"type": "string",
 			"default": "center"
@@ -118,8 +126,8 @@
 			}
 		},
 		"shadow": {
-			"type": "object",
-			"default": {}
+			"type": "array",
+			"default": []
 		}
 	},
 	"supports": {
@@ -135,5 +143,5 @@
 		}
 	},
 	"editorScript": "file:dist/editor.js",
-	"script": "file:dist/script.js"
+	"viewScript": "file:dist/script.js"
 }

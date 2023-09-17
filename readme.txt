@@ -1,19 +1,19 @@
 === Button Block - Get fully customizable & multi-functional buttons ===
 Contributors: abuhayat, charlescormier
-Donate link: https://gum.co/wpdonate/
+Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, multi-functional button, download button, link button, Gutenberg block
-Requires at least: 5.3+
-Tested up to: 6.1.1
-Stable tag: 1.0.4
+Requires at least: 5.9+
+Tested up to: 6.3.1
+Stable tag: 1.0.5
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Get multi functional buttons
+Get multi-functional buttons
 
 == Description ==
 
-Get multi-functional buttons. The Button block plugin comes up with many useful and styling options that make you happy to build responsive, interactive, stylish buttons in a few clicks.
+Get multi-functional buttons. The Button Block plugin comes up with many useful and styling options that make you happy to build responsive, interactive, stylish buttons in a few clicks.
 
 
 **[Demos](https://bblockswp.com/demo/button/)**
@@ -28,22 +28,22 @@ Get multi-functional buttons. The Button block plugin comes up with many useful 
 
 - **3D**: Make button 3D with just single click.
 
-- **Size**: Make button small, medium, large, extra large also full width.
+- **Size**: Make the button small, medium, large, extra large also full width.
 
 - **Animation**: Lots of animation style with duration.
 
 
 = How to use =
-- First install the Button Block plugin
-- Add the Button Block from the block category called "Widgets" in Gutenberg editor.
-- You can change block settings from the right side settings sidebar.
+- First, install the Button Block plugin
+- Add the Button Block from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
 - Enjoy!
 
 * For installation help click on Installation Tab
 
 
 = Feedback =
-- Liked that plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Liked this plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
 
 
 = ⭐ Check out the Parent Plugin of this plugin- =
@@ -113,6 +113,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.5 =
+* Add option for ID and CSS
+* Not load scripts if block is not used.
+
 = 1.0.4 =
 * Fix editor script load in frontend
 
@@ -130,6 +134,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.5 =
+* Add option for ID and CSS
+* Not load scripts if block is not used.
 
 = 1.0.4 =
 * Fix editor script load in frontend

@@ -23,6 +23,10 @@
 			"type": "string",
 			"default": "Button"
 		},
+		"actionType": {
+			"type": "string",
+			"default": "link"
+		},
 		"url": {
 			"type": "string",
 			"default": ""
@@ -31,13 +35,36 @@
 			"type": "string",
 			"default": ""
 		},
+		"tooltipPos": {
+			"type": "string",
+			"default": "top"
+		},
 		"target": {
 			"type": "string",
 			"default": "_self"
 		},
+		"attrs": {
+			"type": "object",
+			"default": {
+				"rel": "noreferrer",
+				"referrerpolicy": "no-referrer"
+			}
+		},
+		"hideOn": {
+			"type": "object",
+			"default": {
+				"desktop": false,
+				"tablet": false,
+				"mobile": false
+			}
+		},
 		"isDownload": {
 			"type": "boolean",
 			"default": false
+		},
+		"downloadFileName": {
+			"type": "string",
+			"default": ""
 		},
 		"isUpIcon": {
 			"type": "boolean",
@@ -58,6 +85,10 @@
 				"title": ""
 			}
 		},
+		"iconPos": {
+			"type": "string",
+			"default": "left"
+		},
 		"type": {
 			"type": "string",
 			"default": "flat"
@@ -70,9 +101,18 @@
 			"type": "string",
 			"default": "medium"
 		},
+		"popup": {
+			"type": "object",
+			"default": {
+				"type": "image",
+				"content": "",
+				"caption": "",
+				"width": ""
+			}
+		},
 		"animationType": {
 			"type": "string",
-			"default": "fade-up"
+			"default": ""
 		},
 		"animationDuration": {
 			"type": "number",
@@ -93,7 +133,11 @@
 		"typography": {
 			"type": "object",
 			"default": {
-				"fontSize": 16,
+				"fontSize": {
+					"desktop": 16,
+					"tablet": 16,
+					"mobile": 16
+				},
 				"fontWeight": 600,
 				"textDecoration": "none"
 			}
@@ -142,6 +186,5 @@
 			"preview": true
 		}
 	},
-	"editorScript": "file:dist/editor.js",
-	"viewScript": "file:dist/script.js"
+	"editorScript": "file:../dist/editor.js"
 }

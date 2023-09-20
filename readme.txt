@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, multi-functional button, download button, link button, Gutenberg block
 Requires at least: 5.9+
 Tested up to: 6.3.1
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -20,17 +20,35 @@ Get multi-functional buttons. The Button Block plugin comes up with many useful 
 
 
 = Features =
-- **Tooltip**: Show tooltip text on button hover.
-
 - **Download**: Download files with this button easily.
 
 - **Icon**: Add icon with button text.
 
-- **3D**: Make button 3D with just single click.
+- **Tooltip**: Show tooltip text on button hover.
 
 - **Size**: Make the button small, medium, large, extra large also full width.
 
+- **3D**: Make button 3D with just single click.
+
 - **Animation**: Lots of animation style with duration.
+
+
+= Pro Features =
+- **Button Action**: Use the button as a link or popup trigger.
+
+- **rel Attribute**: Add the rel/relation attribute to the anchor link.
+
+- **referrer-policy Attribute**: Add the Referrer Policy attribute to the anchor link.
+
+- **Download File Name**: For the download, enter a custom name for the download file.
+
+- **Icon Position**: Set the icon position to the left or right.
+
+- **Tooltip Position**: Choose a different position for the tooltip.
+
+- **Hide on Devices**: Hide on various devices (desktop, tablet, and mobile).
+
+- **Popup Content**: Show Image, Audio, Video, Block Content, Document(.pdf, .doc, .docx, .xls, .xlsx), and Iframe.
 
 
 = How to use =
@@ -113,6 +131,13 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.6 - 17 Sep 2023 =
+* Open the popup by clicking on the button.
+* Add rel, and referrer policy attributes.
+* Download file name feature
+* Icon and Tooltip Position
+* Hide on Devices
+
 = 1.0.5 =
 * Add option for ID and CSS
 * Not load scripts if block is not used.
@@ -134,6 +159,13 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.6 - 17 Sep 2023 =
+* Open the popup by clicking on the button.
+* Add rel, and referrer policy attributes.
+* Download file name feature
+* Icon and Tooltip Position
+* Hide on Devices
 
 = 1.0.5 =
 * Add option for ID and CSS

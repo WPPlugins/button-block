@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Button Block 1.0.6\n"
+"Project-Id-Version: Button Block 1.0.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/button-block-pro\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2023-09-17T09:29:50+00:00\n"
+"POT-Creation-Date: 2023-09-20T08:28:28+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.6.0\n"
 "X-Domain: button-block\n"
@@ -33,632 +33,632 @@ msgid "http://bplugins.com"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10445
+#: dist/editor.js:10503
 msgid "Link"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10446
-#: dist/editor.js:10528
+#: dist/editor.js:10504
+#: dist/editor.js:10586
 msgid "Popup"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10450
+#: dist/editor.js:10508
 msgid "Alternate"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10451
+#: dist/editor.js:10509
 msgid "Author"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10452
+#: dist/editor.js:10510
 msgid "Bookmark"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10453
+#: dist/editor.js:10511
 msgid "External"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10454
+#: dist/editor.js:10512
 msgid "Help"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10455
+#: dist/editor.js:10513
 msgid "License"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10456
+#: dist/editor.js:10514
 msgid "Next"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10457
+#: dist/editor.js:10515
 msgid "No Follow"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10458
+#: dist/editor.js:10516
 msgid "No Opener"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10459
-#: dist/editor.js:10466
+#: dist/editor.js:10517
+#: dist/editor.js:10524
 msgid "No Referrer"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10460
+#: dist/editor.js:10518
 msgid "Prev"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10461
+#: dist/editor.js:10519
 msgid "Search"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10462
+#: dist/editor.js:10520
 msgid "Tag"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10467
+#: dist/editor.js:10525
 msgid "No Referrer When Downgrade"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10468
+#: dist/editor.js:10526
 msgid "Origin"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10469
+#: dist/editor.js:10527
 msgid "Origin When Cross Origin"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10470
+#: dist/editor.js:10528
 msgid "Same Origin"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10471
+#: dist/editor.js:10529
 msgid "Strict Origin When Cross Origin"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10472
+#: dist/editor.js:10530
 msgid "Unsafe Url"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10476
+#: dist/editor.js:10534
 msgid "Top"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10477
-#: dist/editor.js:10484
+#: dist/editor.js:10535
+#: dist/editor.js:10542
 msgid "Right"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10478
+#: dist/editor.js:10536
 msgid "Bottom"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10479
-#: dist/editor.js:10483
+#: dist/editor.js:10537
+#: dist/editor.js:10541
 msgid "Left"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10488
+#: dist/editor.js:10546
 msgid "Flat"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10489
+#: dist/editor.js:10547
 msgid "3D"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10493
+#: dist/editor.js:10551
 msgid "Small"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10494
+#: dist/editor.js:10552
 msgid "Medium"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10495
+#: dist/editor.js:10553
 msgid "Large"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10496
+#: dist/editor.js:10554
 msgid "X Large"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10500
+#: dist/editor.js:10558
 msgid "None"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10501
+#: dist/editor.js:10559
 msgid "Fade"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10502
+#: dist/editor.js:10560
 msgid "Fade Up"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10503
+#: dist/editor.js:10561
 msgid "Fade Down"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10504
+#: dist/editor.js:10562
 msgid "Fade Left"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10505
+#: dist/editor.js:10563
 msgid "Fade Right"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10506
+#: dist/editor.js:10564
 msgid "Flip Up"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10507
+#: dist/editor.js:10565
 msgid "Flip Down"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10508
+#: dist/editor.js:10566
 msgid "Flip Left"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10509
+#: dist/editor.js:10567
 msgid "Flip Right"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10510
+#: dist/editor.js:10568
 msgid "Zoom In"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10511
+#: dist/editor.js:10569
 msgid "Zoom In Up"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10512
+#: dist/editor.js:10570
 msgid "Zoom In Down"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10513
+#: dist/editor.js:10571
 msgid "Zoom In Left"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10514
+#: dist/editor.js:10572
 msgid "Zoom In Right"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10518
+#: dist/editor.js:10576
 msgid "Image"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10519
+#: dist/editor.js:10577
 msgid "Audio"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10520
+#: dist/editor.js:10578
 msgid "Video"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10521
+#: dist/editor.js:10579
 msgid "Content"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10522
+#: dist/editor.js:10580
 msgid "Document"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10523
+#: dist/editor.js:10581
 msgid "Iframe"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10527
+#: dist/editor.js:10585
 msgid "General"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10529
+#: dist/editor.js:10587
 msgid "Style"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10582
-#: dist/editor.js:10738
+#: dist/editor.js:10638
+#: dist/editor.js:10794
 msgid "Button"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10584
+#: dist/editor.js:10640
 msgid "Text:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10588
+#: dist/editor.js:10644
 msgid "Action:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10591
+#: dist/editor.js:10647
 msgid "URL:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10594
+#: dist/editor.js:10650
 msgid "Open link in new tab"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10596
+#: dist/editor.js:10652
 msgid "URL/Link Rel/Relation:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10599
+#: dist/editor.js:10655
 msgid "Enter Referer Policy:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10602
+#: dist/editor.js:10658
 msgid "Download Button"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10605
+#: dist/editor.js:10661
 msgid "Make sure the URL/link is downloadable!"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10607
+#: dist/editor.js:10663
 msgid "Download File Name:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10613
+#: dist/editor.js:10669
 msgid "Elements"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10614
+#: dist/editor.js:10670
 msgid "Upload Icon?"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10617
+#: dist/editor.js:10673
 msgid "Enter Icon URL"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10620
+#: dist/editor.js:10676
 msgid "Icon Position:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10622
+#: dist/editor.js:10678
 msgid "Tooltip Text:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10624
+#: dist/editor.js:10680
 msgid "If you want to add tooltip on button, type text rather then leave empty."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10626
+#: dist/editor.js:10682
 msgid "Tooltip Position:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10628
+#: dist/editor.js:10684
 msgid "Hide On Desktop"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10630
+#: dist/editor.js:10686
 msgid "Hide On Tablet"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10632
+#: dist/editor.js:10688
 msgid "Hide On Mobile"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10636
+#: dist/editor.js:10692
 msgid "Design"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10637
+#: dist/editor.js:10693
 msgid "Button Full Width?"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10640
+#: dist/editor.js:10696
 msgid "Button Size:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10665
+#: dist/editor.js:10721
 msgid "Button Type:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10681
+#: dist/editor.js:10737
 msgid "Animation"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10683
+#: dist/editor.js:10739
 msgid "Type:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10687
+#: dist/editor.js:10743
 msgid "Duration (Speed) (s):"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10693
+#: dist/editor.js:10749
 msgid "Additional"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10695
+#: dist/editor.js:10751
 msgid "ID:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10696
+#: dist/editor.js:10752
 msgid "Enter additional ID"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10699
+#: dist/editor.js:10755
 msgid "CSS:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10700
+#: dist/editor.js:10756
 msgid "Enter additional CSS"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10705
+#: dist/editor.js:10761
 msgid "Options"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10707
+#: dist/editor.js:10763
 msgid "Please select the popup from the button action to enable these options."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10711
+#: dist/editor.js:10767
 msgid "Content Type:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10713
+#: dist/editor.js:10769
 msgid "Image:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10713
+#: dist/editor.js:10769
 msgid "Enter Image URL"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10715
+#: dist/editor.js:10771
 msgid "Audio:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10715
+#: dist/editor.js:10771
 msgid "Enter Audio URL"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10718
+#: dist/editor.js:10774
 msgid "Video:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10718
+#: dist/editor.js:10774
 msgid "Enter Video URL"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10719
+#: dist/editor.js:10775
 msgid "Also support YouTube and Vimeo video."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10723
+#: dist/editor.js:10779
 msgid "Document:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10723
+#: dist/editor.js:10779
 msgid "Enter Document URL"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10724
+#: dist/editor.js:10780
 msgid "Supported Document: .pdf, .doc, .docx, .xls, .xlsx"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10728
+#: dist/editor.js:10784
 msgid "Iframe Source:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10728
+#: dist/editor.js:10784
 msgid "Enter Iframe URL"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10729
+#: dist/editor.js:10785
 msgid "Note: Enter only source URL"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10732
+#: dist/editor.js:10788
 msgid "Title/Caption:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10743
+#: dist/editor.js:10799
 msgid "Hover Colors:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10745
+#: dist/editor.js:10801
 msgid "Padding:"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10757
+#: dist/editor.js:10813
 msgid "Button Action: "
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10757
+#: dist/editor.js:10813
 msgid "Use the button as a link or popup trigger."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10759
+#: dist/editor.js:10815
 msgid "rel Attribute: "
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10759
+#: dist/editor.js:10815
 msgid "Add the rel/relation attribute to the anchor link."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10761
+#: dist/editor.js:10817
 msgid "referrer-policy Attribute: "
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10761
+#: dist/editor.js:10817
 msgid "Add the Referrer Policy attribute to the anchor link."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10763
+#: dist/editor.js:10819
 msgid "Download File Name: "
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10763
+#: dist/editor.js:10819
 msgid "For the download, enter a custom name for the download file."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10765
+#: dist/editor.js:10821
 msgid "Icon Position: "
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10765
+#: dist/editor.js:10821
 msgid "Set the icon position to the left or right."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10767
+#: dist/editor.js:10823
 msgid "Tooltip Position: "
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10767
+#: dist/editor.js:10823
 msgid "Choose a different position for the tooltip."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10769
+#: dist/editor.js:10825
 msgid "Hide on Devices: "
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10769
+#: dist/editor.js:10825
 msgid "Hide on various devices (desktop, tablet, and mobile)."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10771
+#: dist/editor.js:10827
 msgid "Popup Content: "
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10771
+#: dist/editor.js:10827
 msgid "Show Image, Audio, Video, Block Content, Document(.pdf, .doc, .docx, .xls, .xlsx), and Iframe."
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10777
+#: dist/editor.js:10833
 msgid "Button in left"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10778
+#: dist/editor.js:10834
 msgid "Button in center"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:10779
+#: dist/editor.js:10835
 msgid "Button in right"
 msgstr ""
 
 #: dist/editor.js:15
-#: dist/editor.js:11361
+#: dist/editor.js:11422
 msgid "Button Text"
 msgstr ""
 

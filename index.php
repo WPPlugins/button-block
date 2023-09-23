@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Button Block
  * Description: Implement multi-functional button
- * Version: 1.0.6
+ * Version: 1.0.7
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -23,11 +23,11 @@ register_activation_hook( __FILE__, function () {
 } );
 
 // Constant
-define( 'BTN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.6' );
+define( 'BTN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.7' );
 define( 'BTN_DIR_URL', plugin_dir_url( __FILE__ ) );
 define( 'BTN_DIR_PATH', plugin_dir_path( __FILE__ ) );
-define( 'BTN_HAS_FREE', 'button-block/index.php' ===  plugin_basename( __FILE__ ) );
-define( 'BTN_HAS_PRO', 'button-block-pro/index.php' ===  plugin_basename( __FILE__ ) );
+define( 'BTN_HAS_FREE', 'button-block/index.php' === plugin_basename( __FILE__ ) );
+define( 'BTN_HAS_PRO', 'button-block-pro/index.php' === plugin_basename( __FILE__ ) );
 
 if( BTN_HAS_FREE ){
 	if( !function_exists( 'btn_init' ) ){
@@ -54,24 +54,32 @@ if( !class_exists( 'BTNPlugin' ) ){
 		function __construct(){
 			add_action( 'wp_ajax_btnPipeChecker', [$this, 'btnPipeChecker'] );
 			add_action( 'wp_ajax_nopriv_btnPipeChecker', [$this, 'btnPipeChecker'] );
+			add_action( 'admin_init', [$this, 'registerSettings'] );
+			add_action( 'rest_api_init', [$this, 'registerSettings']);
 		}
 
 		function btnPipeChecker(){
-			$nonce = $_GET['_wpnonce'];
+			$nonce = $_POST['_wpnonce'];
 
 			if( !wp_verify_nonce( $nonce, 'wp_ajax' )){
-				echo wp_send_json( [
-					'success' => false
-				] );
-				wp_die();
+				wp_send_json_error( 'Invalid Request' );
 			}
 
-			echo wp_send_json( [
-				'data' => [
-					'isPipe' => BTN_HAS_PRO ? \btn_fs()->is__premium_only() && \btn_fs()->can_use_premium_code() : false
-				]
+			wp_send_json_success( [
+				'isPipe' => BTN_HAS_PRO ? \btn_fs()->is__premium_only() && \btn_fs()->can_use_premium_code() : false
 			] );
-			wp_die();
+		}
+
+		function registerSettings(){
+			register_setting( 'btnUtils', 'btnUtils', [
+				'show_in_rest'		=> [
+					'name'			=> 'btnUtils',
+					'schema'		=> [ 'type' => 'string' ]
+				],
+				'type'				=> 'string',
+				'default'			=> wp_json_encode( [ 'nonce' => wp_create_nonce( 'wp_ajax' ) ] ),
+				'sanitize_callback'	=> 'sanitize_text_field'
+			] );
 		}
 	}
 	new BTNPlugin;

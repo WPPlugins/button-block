@@ -106,8 +106,8 @@
             return $this->lc->isPipe;
         }
 
-        public function uninstall_plugin( $__FILE__ ){
-            deactivate_plugins( plugin_basename( $__FILE__ ) );
+        public function uninstall_plugin(  ){
+            deactivate_plugins( plugin_basename( $this->__FILE__ ) );
         }
     }
  }

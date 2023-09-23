@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, multi-functional button, download button, link button, Gutenberg block
 Requires at least: 5.9+
 Tested up to: 6.3.1
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -16,7 +16,8 @@ Get multi-functional buttons
 Get multi-functional buttons. The Button Block plugin comes up with many useful and styling options that make you happy to build responsive, interactive, stylish buttons in a few clicks.
 
 
-**[Demos](https://bblockswp.com/demo/button/)**
+**[Demos](https://bplugins.com/products/button-block)**
+**[Buy Now](https://bplugins.com/products/button-block/#pricing)**
 
 
 = Features =
@@ -131,6 +132,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.7 - 20 Sep 2023 =
+* Update SDK and Premium Handling
+
 = 1.0.6 - 17 Sep 2023 =
 * Open the popup by clicking on the button.
 * Add rel, and referrer policy attributes.
@@ -159,6 +163,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.7 - 20 Sep 2023 =
+* Update SDK and Premium Handling
 
 = 1.0.6 - 17 Sep 2023 =
 * Open the popup by clicking on the button.

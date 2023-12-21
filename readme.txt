@@ -1,10 +1,10 @@
 === Button Block - Get fully customizable & multi-functional buttons ===
-Contributors: abuhayat, charlescormier
+Contributors: abuhayat, charlescormier, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, multi-functional button, download button, link button, Gutenberg block
 Requires at least: 5.9+
-Tested up to: 6.3.1
-Stable tag: 1.0.7
+Tested up to: 6.4.1
+Stable tag: 1.0.8
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -13,7 +13,7 @@ Get multi-functional buttons
 
 == Description ==
 
-Get multi-functional buttons. The Button Block plugin comes up with many useful and styling options that make you happy to build responsive, interactive, stylish buttons in a few clicks.
+Get multi-functional buttons. The Button Block plugin comes up with many useful styling options that make you happy to build responsive, interactive, stylish buttons in a few clicks.
 
 
 **[Demos](https://bplugins.com/products/button-block)**
@@ -62,7 +62,7 @@ Get multi-functional buttons. The Button Block plugin comes up with many useful 
 
 
 = Feedback =
-- Liked this plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
 = ⭐ Check out the Parent Plugin of this plugin- =
@@ -132,6 +132,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.8 - 23 Sep 2023 =
+* Update download option notice.
+
 = 1.0.7 - 20 Sep 2023 =
 * Update SDK and Premium Handling
 
@@ -150,7 +153,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Fix editor script load in frontend
 
 = 1.0.3 =
-* Reduce assets load
+* Reduce asset load
 
 = 1.0.2 =
 * Upload custom icon feature
@@ -164,6 +167,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Upgrade Notice ==
 
+= 1.0.8 - 23 Sep 2023 =
+* Update download option notice.
+
 = 1.0.7 - 20 Sep 2023 =
 * Update SDK and Premium Handling
 
@@ -182,7 +188,7 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Fix editor script load in frontend
 
 = 1.0.3 =
-* Reduce assets load
+* Reduce asset load
 
 = 1.0.2 =
 * Upload custom icon feature

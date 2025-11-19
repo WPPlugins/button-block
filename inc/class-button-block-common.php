@@ -10,7 +10,7 @@ class Button_Common{
     add_filter('use_block_editor_for_post', array($this ,'btn_block_use_block_editor_callback'), 999, 2);
     add_filter( 'manage_button-block_posts_columns', [$this, 'manageBTNBlockPostsColumns'], 10 );  
 		add_action( 'manage_button-block_posts_custom_column', [$this, 'manageBTNBlockPostsCustomColumns'], 10, 2 );
-    add_shortcode( 'btn_block', [$this, 'onBtnBlockAddShortcode'] );
+    add_shortcode( 'btn_block', [$this, 'onAddShortcode'] );
     add_action('wp_ajax_custom_get_user_roles', array($this, 'btn_custom_get_user_roles_callback'));
     add_action( 'admin_init', array($this, 'add_option_in_general_settings') );
 	}
@@ -137,17 +137,45 @@ function helpPage(){ ?>
 		}
 	}
 
-  function onBtnBlockAddShortcode( $atts ) {
-		$post_id = $atts['id'];
+    function onAddShortcode( $atts ) {
+      $post_id = $atts['id'];
+      $post = get_post( $post_id );
 
-		$post = get_post( $post_id );
-		$blocks = parse_blocks( $post->post_content );
+      if ( !$post ) {
+          return '';
+      }
 
-		ob_start();
-		echo render_block($blocks[0]);
+      if ( post_password_required( $post ) ) {
+          return get_the_password_form( $post );
+      }
 
-		return ob_get_clean();
-	}
+      switch ( $post->post_status ) {
+          case 'publish':
+              return $this->displayContent( $post );
+              
+          case 'private':
+              if (current_user_can('read_private_posts')) {
+                  return $this->displayContent( $post );
+              }
+              return '';
+              
+          case 'draft':
+          case 'pending':
+          case 'future':
+              if ( current_user_can( 'edit_post', $post_id ) ) {
+                  return $this->displayContent( $post );
+              }
+              return '';
+              
+          default:
+              return '';
+      }
+  }
+
+  function displayContent( $post ){
+      $blocks = parse_blocks( $post->post_content );
+      return render_block( $blocks[0] );
+  }
 
     function btn_custom_get_user_roles_callback()
   {

@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Button Block
  * Description: Implement multi-functional button
- * Version: 1.0.9
+ * Version: 1.1.0
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -23,7 +23,7 @@ register_activation_hook( __FILE__, function () {
     }
 } );
 // Constant
-define( 'BTN_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.9' ) );
+define( 'BTN_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.0' ) );
 define( 'BTN_DIR_URL', plugin_dir_url( __FILE__ ) );
 define( 'BTN_DIR_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BTN_HAS_FREE', 'button-block/index.php' === plugin_basename( __FILE__ ) );

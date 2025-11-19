@@ -6,9 +6,9 @@
  * @license     https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License Version 3
  * @since       1.0.0
  */
-$this_sdk_version = '1.1.2';
+$this_sdk_version = '2.0.0';
 
-if ( !class_exists( 'BPluginsFSLite' ) && file_exists( dirname( __FILE__ ) . '/require.php' ) ) {
+if ( !class_exists( 'BPluginsFSLite' ) ) {
     // require all elements
     require_once dirname( __FILE__ ) . '/require.php';
     class BPluginsFSLite
@@ -18,7 +18,7 @@ if ( !class_exists( 'BPluginsFSLite' ) && file_exists( dirname( __FILE__ ) . '/r
         protected  $config = array() ;
         protected  $__FILE__ = __FILE__ ;
         private  $lc = null ;
-        public function __construct( $__FILE__, $config = array() )
+        function __construct( $__FILE__, $config = array() )
         {
             $this->__FILE__ = $__FILE__;
             $config_file = plugin_dir_path( $this->__FILE__ ) . 'bsdk_config.json';
@@ -46,12 +46,12 @@ if ( !class_exists( 'BPluginsFSLite' ) && file_exists( dirname( __FILE__ ) . '/r
             $this->register();
         }
         
-        public function register()
+        function register()
         {
             add_action( 'plugins_loaded', [ $this, 'i18n' ] );
         }
         
-        public function i18n()
+        function i18n()
         {
             load_plugin_textdomain( 'bPlugins-sdk', false, plugin_dir_url( __FILE__ ) . '/languages/' );
         }
@@ -71,7 +71,7 @@ if ( !class_exists( 'BPluginsFSLite' ) && file_exists( dirname( __FILE__ ) . '/r
             deactivate_plugins( plugin_basename( $this->__FILE__ ) );
         }
         
-        public function can_use_premium_code()
+        function can_use_premium_code()
         {
             return $this->is_premium();
         }

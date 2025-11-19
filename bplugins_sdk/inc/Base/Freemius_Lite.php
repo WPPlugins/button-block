@@ -6,6 +6,7 @@ if(!class_exists('Freemius_Lite')){
         // protected $api_endpoint = 'http://localhost/freemius/wp-json/freemius/v1/middleware/time';
         public $api = null;
         protected $_scope = null;
+        public $headers = [];
         function __construct($scope = null, $id = null, $public_key = null, $secret_key = null){
             if($scope && $id && $public_key){
                 $this->headers = $this->generate_authorization_header('', $scope, $id, $public_key, $secret_key);
@@ -94,14 +95,14 @@ if(!class_exists('Freemius_Lite')){
 
             $result = $this->_permission_update($params, $headers);
 
-            if($result->data->error || $result->data->code === 'rest_invalid_json' || $result->data->code === 'unauthorized_access'){
+            if( isset($result->data->error) || (isset($result->data->code) && ($result->data->code === 'rest_invalid_json' || $result->data->code === 'unauthorized_access'))){
                 return [
                     'success' => false,
-                    'message' => $result->data->message
+                    'message' => isset($result->data->message) ? $result->data->message : 'error line 96'
                 ];
             }
             
-            if($result){
+            if(isset($result->data->permissions)){
                 $fs_accounts['plugin_data'][$config->slug]['is_user_tracking_allowed'] = $result->data->permissions->user;
                 $fs_accounts['plugin_data'][$config->slug]['is_site_tracking_allowed'] = $result->data->permissions->site;
                 $fs_accounts['plugin_data'][$config->slug]['is_events_tracking_allowed'] = $result->data->permissions->site;
@@ -109,7 +110,7 @@ if(!class_exists('Freemius_Lite')){
                 update_option('fs_accounts', $fs_accounts);
                 return [
                     'success' => true,
-                    'data' => []
+                    'data' => $result
                 ];
             }
             

@@ -11,6 +11,7 @@ class FS_Lite{
     protected $_upgraded = false;
     protected $version = false;
     protected $dir = __DIR__;
+    protected $path = null;
     protected $blockHandler = null;
     protected $fs_version = '2.5.12';
     protected $accounts_key = 'bs_accounts';

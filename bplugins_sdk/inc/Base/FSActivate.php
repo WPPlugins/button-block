@@ -73,14 +73,16 @@ class FSActivate extends FS_LITE{
             $fs_accounts = $this->get_fs_accounts();
             if(isset($info['is_skip_activation']) && $info['is_skip_activation']){
                 $site = $this->get_data();
-                $secret_key = (boolean) $site->secret_key;
-                $public_key = (boolean) $site->public_key;
-                if( $secret_key && $public_key ){
-                    if(isset($fs_accounts['plugin_data'][$this->config->slug]['is_anonymous'])){
-                        unset($fs_accounts['plugin_data'][$this->config->slug]['is_anonymous']);
+                if( $site ){
+                    $secret_key = (boolean) $site->secret_key;
+                    $public_key = (boolean) $site->public_key;
+                    if( $secret_key && $public_key ){
+                        if(isset($fs_accounts['plugin_data'][$this->config->slug]['is_anonymous'])){
+                            unset($fs_accounts['plugin_data'][$this->config->slug]['is_anonymous']);
+                        }
+                    }else {
+                        $fs_accounts['plugin_data'][$this->config->slug]['is_anonymous'] = ['is' => true];
                     }
-                }else {
-                    $fs_accounts['plugin_data'][$this->config->slug]['is_anonymous'] = ['is' => true];
                 }
             }else {
                 if(isset($info['user_id']) && $info['user_id']) {

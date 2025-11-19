@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, multi-functional button, download button, link button, Gutenberg block
 Requires at least: 6.2+
 Tested up to: 6.4.3
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -50,6 +50,8 @@ Get multi-functional buttons. The Button Block plugin comes up with many useful 
 - **Hide on Devices**: Hide on various devices (desktop, tablet, and mobile).
 
 - **Popup Content**: Show Image, Audio, Video, Block Content, Document(.pdf, .doc, .docx, .xls, .xlsx), and Iframe.
+
+- **Security Features**: Login, Password , Email Required.
 
 
 = How to use =

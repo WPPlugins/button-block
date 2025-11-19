@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Button Block
  * Description: Implement multi-functional button
- * Version: 1.1.1
+ * Version: 1.1.2
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -64,8 +64,9 @@ if ( function_exists( 'btn_fs' ) ) {
                     'days'               => 7,
                     'is_require_payment' => true,
                 ],
+                    'has_affiliation'     => 'all',
                     'menu'                => [
-                    'slug'    => 'button-block.php',
+                    'slug'    => 'edit.php?post_type=button-block',
                     'contact' => false,
                     'support' => false,
                 ],
@@ -80,6 +81,8 @@ if ( function_exists( 'btn_fs' ) ) {
         do_action( 'btn_fs_loaded' );
     }
     
+    require_once BTN_DIR_PATH . 'inc/block.php';
+    require_once BTN_DIR_PATH . 'inc/class-button-block-common.php';
     
     if ( BTN_HAS_PRO ) {
         require_once BTN_DIR_PATH . 'inc/AdminMenu.php';
@@ -95,7 +98,6 @@ if ( function_exists( 'btn_fs' ) ) {
         return ( BTN_HAS_PRO ? btn_fs()->can_use_premium_code() : false );
     }
     
-    require_once BTN_DIR_PATH . 'inc/block.php';
     // Button Block
     
     if ( !class_exists( 'BTNPlugin' ) ) {

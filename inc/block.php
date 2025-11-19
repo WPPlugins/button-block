@@ -23,6 +23,31 @@ class BTNBlock{
 		wp_set_script_translations( 'btn-button-editor-script', 'button-block', BTN_DIR_PATH . 'languages' );
 	}
 
+
+function my_get_current_user_roles() {
+ 
+  if( is_user_logged_in() ) {
+ 
+    $user = wp_get_current_user();
+ 
+    $roles = ( array ) $user->roles;
+ 
+    return $roles;
+ 
+  } else {
+ 
+    return array();
+ 
+  }
+ 
+}
+function get_login_url() {
+  
+    $site_url = wp_login_url();
+
+    return $site_url;
+}
+
 	function render( $attributes ){
 		extract( $attributes );
 
@@ -45,7 +70,7 @@ class BTNBlock{
 		} // Convert the blocks to dom elements
 
 		ob_start(); ?>
-		<div class='<?php echo esc_attr( $blockClassName ); ?>' id='btnButton-<?php echo esc_attr( $cId ) ?>' data-attributes='<?php echo esc_attr( wp_json_encode( array_replace( $attributes, [ 'popup' => $popup ] ) ) ); ?>' data-nonce='<?php echo esc_attr( wp_json_encode( wp_create_nonce( 'wp_ajax' ) ) ); ?>'></div>
+		<div class='<?php echo esc_attr( $blockClassName ); ?>' id='btnButton-<?php echo esc_attr( $cId ) ?>' data-role=<?php echo esc_attr(wp_json_encode($this->my_get_current_user_roles())); ?> data-loginurl=<?php echo esc_attr(wp_json_encode($this->get_login_url())); ?> data-attributes='<?php echo esc_attr( wp_json_encode( array_replace( $attributes, [ 'popup' => $popup ] ) ) ); ?>' data-nonce='<?php echo esc_attr( wp_json_encode( wp_create_nonce( 'wp_ajax' ) ) ); ?>'></div>
 
 		<?php return ob_get_clean();
 	} // Render

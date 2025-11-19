@@ -3,8 +3,8 @@ Contributors: abuhayat, charlescormier, freemius, shehab24
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, multi-functional button, download button, link button, Gutenberg block
 Requires at least: 6.2+
-Tested up to: 6.4.2
-Stable tag: 1.1.0
+Tested up to: 6.4.3
+Stable tag: 1.1.1
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -140,6 +140,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.1 - 3 Feb 2024 =
+* Fix activation issue.
+
 = 1.1.0 - 22 Jan 2024 =
 * General improvements and optimizations.
 
@@ -180,6 +183,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.1 - 3 Feb 2024 =
+* Fix activation issue.
 
 = 1.1.0 - 22 Jan 2024 =
 * General improvements and optimizations.

@@ -6,14 +6,13 @@ class BTNBlock{
 	}
 
 	function enqueueBlockAssets(){
-		wp_register_style( 'fontAwesome', BTN_DIR_URL . 'assets/css/font-awesome.min.css', [], '6.4.2' ); // Icon
+		wp_register_style( 'fontAwesome', BTN_DIR_URL . 'assets/css/font-awesome.min.css', [], '6.4.2' );
 		wp_register_style( 'aos', BTN_DIR_URL . 'assets/css/aos.css', [], '3.0.0' );
 		wp_register_script( 'aos', BTN_DIR_URL . 'assets/js/aos.js', [], '3.0.0', true );
 	}
 
 	function onInit() {
 		wp_register_style( 'btn-button-style', BTN_DIR_URL . 'dist/style.css', [ 'fontAwesome', 'aos' ], BTN_VERSION ); // Style
-
 		wp_register_style( 'btn-button-editor-style', BTN_DIR_URL . 'dist/editor.css', [ 'btn-button-style' ], BTN_VERSION ); // Backend Style
 
 		register_block_type( __DIR__, [
@@ -32,7 +31,8 @@ class BTNBlock{
 		wp_set_script_translations( 'btn-button-script', 'button-block', BTN_DIR_PATH . 'languages' );
 
 		$className = $className ?? '';
-		$blockClassName = "wp-block-btn-button $className align$align";
+		$extraClass = btnIsPremium() ? 'premium' : 'free';
+		$blockClassName = "wp-block-btn-button $extraClass $className align$align";
 
 		$popup = $popup ?? [ 'type' => 'image', 'content' => '', 'caption' => '' ];
 

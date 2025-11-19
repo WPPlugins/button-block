@@ -6,7 +6,7 @@ class BTNBlock{
 	}
 
 	function enqueueBlockAssets(){
-		wp_register_style( 'fontAwesome', BTN_DIR_URL . 'assets/css/fontAwesome.min.css', [], '5.15.4' );
+		wp_register_style( 'fontAwesome', BTN_DIR_URL . 'assets/css/font-awesome.min.css', [], '6.4.2' ); // Icon
 		wp_register_style( 'aos', BTN_DIR_URL . 'assets/css/aos.css', [], '3.0.0' );
 		wp_register_script( 'aos', BTN_DIR_URL . 'assets/js/aos.js', [], '3.0.0', true );
 	}

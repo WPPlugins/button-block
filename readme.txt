@@ -1,10 +1,10 @@
 === Button Block - Get fully customizable & multi-functional buttons ===
-Contributors: abuhayat, charlescormier, freemius
+Contributors: abuhayat, charlescormier, freemius , shehab24
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, multi-functional button, download button, link button, Gutenberg block
-Requires at least: 5.9+
-Tested up to: 6.4.1
-Stable tag: 1.0.8
+Requires at least: 6.2+
+Tested up to: 6.4.2
+Stable tag: 1.0.9
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -127,10 +127,21 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 == Screenshots ==
 
 1. Settings
-2. Button
+2. Icons
+3. Tooltips
+4. Customized
+5. Popup- Image
+6. Popup- Audio
+7. Popup- Video
+8. Popup- Content
+9. Popup- Document
+10. Popup- IFrame
 
 
 == Changelog ==
+
+= 1.0.9 - 21 Dec 2023 =
+* Update SDK
 
 = 1.0.8 - 23 Sep 2023 =
 * Update download option notice.
@@ -166,6 +177,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.9 - 21 Dec 2023 =
+* Update SDK
 
 = 1.0.8 - 23 Sep 2023 =
 * Update download option notice.

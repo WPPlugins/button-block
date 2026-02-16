@@ -3,8 +3,8 @@ Contributors: bplugins, abuhayat, charlescormier, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, multi-functional button, download button, link button, Gutenberg block
 Requires at least: 6.2+
-Tested up to: 6.8
-Stable tag: 1.2.2
+Tested up to: 6.9
+Stable tag: 1.2.3
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -13,7 +13,7 @@ Get multi-functional buttons
 
 == Description ==
 
-[**Demos**](https://bplugins.com/products/button-block/) | [**Buy Now**](https://bplugins.com/products/button-block/#pricing) | [**Demo**](https://bplugins.com/products/button-block/#demo)
+[**Demos**](https://bplugins.com/products/button-block/) | [**Buy Now**](https://bplugins.com/products/button-block/pricing/) | [**Demo**](https://bplugins.com/products/button-block/#demo)
 
 Get multi-functional buttons. The Button Block plugin comes up with many useful styling options that make you happy to build responsive, interactive, stylish buttons in a few clicks.
 
@@ -134,10 +134,6 @@ You can use unlimited times as you want.
 
 You can post your questions on the [support forum here](https://wordpress.org/support/plugin/button-block/)
 
-= Where do I report security bugs found in this plugin? =
-
-Please report security bugs found in the source code of the Button Block plugin through the [Patchstack Vulnerability Disclosure Program](https://patchstack.com/database/vdp/9e5fc060-828d-4eab-9316-0ec6efd6f6b5). The Patchstack team will assist you with verification, CVE assignment, and notify the developers of this plugin.
-
 
 == Screenshots ==
 
@@ -155,8 +151,12 @@ Please report security bugs found in the source code of the Button Block plugin 
 
 == Changelog ==
 
+= 1.2.3 - 25 Nov 2025 =
+* **Update:** Extend Icons library.
+* **Update:** Only load libraries when needed.
+
 = 1.2.2 - 21 Jul 2025 =
-* Fix popup issue.
+* **Fix:** Popup issue.
 
 = 1.2.1 - 20 Jul 2025 =
 * Fix Post Duplicate issue.

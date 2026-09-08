@@ -1,79 +1,89 @@
-=== Button Block – stylish buttons that get more clicks ===
+=== Button Block – Stylish buttons that get more clicks ===
 Contributors: bplugins, abuhayat, charlescormier, freemius
-Tags: download button, link button, multi-functional button, gutenberg block, block
-Tested up to: 7.1
-Stable tag: 1.2.5
-Requires PHP: 7.4
-Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
+Tags: block, multi-functional button, download button, link button, Gutenberg block
+Requires at least: 6.5
+Tested up to: 7.1
+Stable tag: 1.2.6
+Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Multi-functional Gutenberg button block – download buttons, link buttons, icons, tooltips, 3D styles, and animations in a few clicks.
+Get multi-functional buttons
 
 == Description ==
 
-**Design responsive, interactive, stylish buttons in a few clicks – download buttons, link buttons, icons, tooltips, and animations, all inside the block editor.**
-
-[**Demos**](https://bplugins.com/products/button-block/#demo) | [**Button Block**](https://bplugins.com/products/button-block/) | [**Pricing**](https://bplugins.com/products/button-block/pricing/)
+[**Demos**](https://bplugins.com/products/button-block/) | [**Buy Now**](https://bplugins.com/products/button-block/pricing/) | [**Demo**](https://bplugins.com/products/button-block/#demo)
 
 https://youtube.com/watch?v=XzyKjtThVoo
 
-### Why Button Block?
+Get multi-functional buttons. The Button Block plugin comes up with many useful styling options that make you happy to build responsive, interactive, stylish buttons in a few clicks.
 
-The default button gets ignored. **Button Block** comes with many useful styling options that make it easy to build responsive, interactive, stylish buttons that visitors actually notice – no custom CSS required.
 
-Add icons and tooltips, switch between small, medium, large, extra large, or full-width sizes, turn any button 3D with a single click, or apply animations with custom durations. You can even turn a button into a file download trigger – all from the familiar Gutenberg sidebar.
+### Features of Button Block
 
-### Free Features
+- **Download**: Download files with this button easily.
 
-- **Download Button:** Let visitors download files with one click.
-- **Icon Support:** Add an icon alongside your button text.
-- **Tooltip:** Show tooltip text when visitors hover over the button.
-- **Flexible Sizes:** Small, medium, large, extra large, or full width.
-- **3D Style:** Make any button 3D with a single click.
-- **Animations:** Lots of animation styles with adjustable duration.
-- **Hide Menu:** Hide the Button Block option from the admin menu if you prefer a cleaner dashboard.
+- **Icon**: Add icon with button text.
 
-### Pro Version
+- **Tooltip**: Show tooltip text on button hover.
 
-Upgrade to [**Button Block Pro**](https://bplugins.com/products/button-block/pricing/) for advanced actions, popups, and fine-grained control.
+- **Size**: Make the button small, medium, large, extra large also full width.
 
-**Pro features include:**
+- **3D**: Make button 3D with just single click.
 
-- **Button Action:** Use the button as a link or a popup trigger.
-- **Popup Content:** Show Image, Audio, Video, Block Content, Documents (.pdf, .doc, .docx, .xls, .xlsx), and Iframe in a popup.
-- **Security Features:** Require Login, Password, or Email before access.
-- **Download File Name:** Set a custom name for the downloaded file.
-- **rel Attribute:** Add the rel/relation attribute to the anchor link.
-- **referrer-policy Attribute:** Add the Referrer Policy attribute to the anchor link.
-- **Icon Position:** Place the icon on the left or right of the text.
-- **Tooltip Position:** Choose where the tooltip appears.
-- **Hide on Devices:** Hide the button on desktop, tablet, or mobile.
+- **Animation**: Lots of animation style with duration.
 
-### How to Use Button Block – Quick Start
+- **Shortcode**: Save a button once and place it anywhere with a shortcode.
+
+- **Hide Menu**: Hide Button block option from admin menu.
+
+
+### Premium Features of Button Block
+
+- **Button Action**: Use the button as a link or popup trigger.
+
+- **rel Attribute**: Add the rel/relation attribute to the anchor link.
+
+- **referrer-policy Attribute**: Add the Referrer Policy attribute to the anchor link.
+
+- **Download File Name**: For the download, enter a custom name for the download file.
+
+- **Icon Position**: Set the icon position to the left or right.
+
+- **Tooltip Position**: Choose a different position for the tooltip.
+
+- **Hide on Devices**: Hide on various devices (desktop, tablet, and mobile).
+
+- **Popup Content**: Show Image, Audio, Video, Block Content, Document(.pdf, .doc, .docx, .xls, .xlsx), and Iframe.
+
+- **Security Features**: Protect a button behind a login, a password, or an email. The link is delivered only after the visitor passes the check.
+
+- **Email Leads**: Collect the emails an email protected button captures, and browse them from the admin.
+
+
+### How to use Button Block
+Getting started is easy.
 
 https://youtube.com/watch?v=7AsT69P2bMk
 
-1. Install and activate the **Button Block** plugin.
-2. In the Gutenberg editor, add the **Button Block** from the "Widgets" block category.
-3. Adjust the button's style, size, icon, and behavior from the right-side settings sidebar.
-4. Publish – your button is live!
+**Step by Step Setup**
+- First, install the Button Block plugin
+- Add the Button Block from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
+- Enjoy!
 
-For installation help, see the Installation tab.
+* For installation help click on Installation Tab
 
-### Use Cases
 
-- **Call-to-action buttons:** Drive sign-ups, purchases, and inquiries with buttons that stand out.
-- **File downloads:** Offer PDFs, documents, and media files with a styled download button.
-- **Popup triggers (Pro):** Open images, videos, forms, or documents in a popup on click.
-- **Landing pages:** Match buttons to your brand with 3D styles, icons, and animations.
+= Feedback =
+- Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
-Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 ### Check out the Parent Plugin of this plugin-
 
 [**B Blocks**](https://bblockswp.com) – A blocks collection and page building tool for Gutenberg.
+
 
 ### Check out our other WordPress Plugins-
 
@@ -89,47 +99,47 @@ Did you like this plugin? Dislike it? Have a feature request? [Please share your
 
 [**Advanced Post Block**](https://bplugins.com/products/advanced-post-block/) – Show posts and custom posts in different layouts.
 
+
 == Installation ==
 
-**From your WordPress dashboard (recommended):**
+= From Gutenberg Editor: =
+1. Go to the WordPress Block/Gutenberg Editor
+2. Search For **Button Block**
+3. Click on the **Button Block** to add the block
 
-1. Go to **Plugins → Add New**.
-2. Search for **"Button Block"**.
-3. Click **Install Now**, then **Activate**.
-4. In the block editor, search for **Button Block** and add it to any page or post.
+= Download & Upload: =
+1. Download the **Button Block** plugin (*.zip file*)
+2. In your admin area, go to the Plugins menu and click on **Add New**
+3. Click on **Upload Plugin** and choose the **`button-block.zip`** file and click on **Install Now**
+4. Activate the plugin and Enjoy!
 
-**Manual installation:**
+= Manually: =
+1. Download and upload the **Buttons Block** plugin to the **`/wp-content/plugins/`** directory
+2. Activate the plugin through the Plugins menu in WordPress
 
-1. Download the **Button Block** plugin (*.zip file*).
-2. In your admin area, go to **Plugins → Add New** and click **Upload Plugin**.
-3. Choose the `button-block.zip` file and click **Install Now**.
-4. Activate the plugin – or upload the extracted folder to `/wp-content/plugins/` and activate from the **Plugins** menu.
 
 == Frequently Asked Questions ==
 
 = Is Button Block free? =
-Yes, Button Block is a free Gutenberg block plugin. A Pro version adds popup actions, security options, and more.
+
+Yes, Button Block is a free Gutenberg block plugin.
 
 = Does it work with any WordPress theme? =
-Yes, it works with any standard WordPress theme.
+
+Yes, it will work with any standard WordPress theme.
 
 = Can I change block settings? =
-Yes, you can change all block settings from the Gutenberg block editor's right sidebar.
 
-= How many times can I reuse the block? =
-You can use it unlimited times across your site.
+Yes, you can change block settings from the Gutenberg block editor's right sidebar.
 
-= Can I create a download button with this plugin? =
-Yes. The free version lets visitors download files via the button. The Pro version also lets you set a custom name for the downloaded file.
+= How many times can I reuse a block? =
 
-= Can I add an icon or tooltip to my button? =
-Yes. You can add an icon with the button text and show a tooltip on hover in the free version. The Pro version lets you control icon and tooltip positions.
-
-= Can the button open a popup? =
-Yes, with the Pro version the button can trigger a popup showing an image, audio, video, block content, documents (.pdf, .doc, .docx, .xls, .xlsx), or an iframe.
+You can use unlimited times as you want.
 
 = Where can I get support? =
-You can post your questions on the [support forum here](https://wordpress.org/support/plugin/button-block/).
+
+You can post your questions on the [support forum here](https://wordpress.org/support/plugin/button-block/)
+
 
 == Screenshots ==
 
@@ -144,42 +154,14 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 9. Popup- Document
 10. Popup- IFrame
 
-== Third-Party Libraries ==
-
-This plugin bundles the following third-party JavaScript/PHP/CSS libraries.
-
-= Font Awesome 7 =
-* **Source:** https://fontawesome.com/
-* **GitHub:** https://github.com/FortAwesome/Font-Awesome
-* **License:** MIT (for code), SIL OFL 1.1 (for fonts), CC BY 4.0 (for icons)
-* **Purpose:** Provides vector icons library for styling buttons.
-
-= AOS (Animate on Scroll) =
-* **Source:** https://michalsnik.github.io/aos/
-* **GitHub:** https://github.com/michalsnik/aos
-* **License:** MIT – https://github.com/michalsnik/aos/blob/master/LICENSE
-* **Purpose:** Provides scroll-driven entry animations for button block elements.
-
-= Freemius Lite SDK =
-* **Source:** [https://bplugins.com/](https://bplugins.com/)
-* **GitHub:** [https://github.com/bPlugins/freemius-lite-sdk](https://github.com/bPlugins/freemius-lite-sdk)
-* **License:** GPL-2.0-or-later – [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
-* **Purpose:** Provides an opt-in consent form for usage tracking and analytics to help improve the plugin. No data is sent before explicit user consent.
-* **External Services:** Communicates with `api.bplugins.com` (activation events) and `wp.freemius.com` (opt-in processing) only after user opt-in. See [bPlugins Privacy Policy](https://bplugins.com/privacy-policy) and [Freemius Privacy Policy](https://freemius.com/privacy/).
-
-= Freemius SDK =
-* **Source:** [https://freemius.com/](https://freemius.com/)
-* **GitHub:** [https://github.com/Freemius/wordpress-sdk](https://github.com/Freemius/wordpress-sdk)
-* **License:** GPLv3 – [https://github.com/Freemius/wordpress-sdk/blob/master/LICENSE.txt](https://github.com/Freemius/wordpress-sdk/blob/master/LICENSE.txt)
-* **Purpose:** Provides opt-in usage tracking and analytics to help improve the plugin.
-
-= bpl-tools =
-* Source / GitHub: https://github.com/bPlugins/bpl-tools
-* License: GPL-2.0-or-later – https://www.gnu.org/licenses/gpl-2.0.html
-* Purpose: Shared utility library providing admin dashboard components and common Gutenberg editor controls.
-* External Services: The library may connect to bPlugins, WordPress.org, and Freemius services for product data and checkout functionality. See full details: https://github.com/bPlugins/bpl-tools#external-requests--why-they-are-made
 
 == Changelog ==
+
+= 1.2.6 - 08 Sep 2026 =
+* **Fix:** Open in new tab opened two tabs instead of one.
+* **Fix:** Download button opened an extra blank tab alongside the download.
+* **Update:** The shortcode is now shown in the block sidebar while editing a saved button.
+* **Update:** A button without a link is now a real button element, so it works with the keyboard and screen readers.
 
 = 1.2.5 - 10 Jun 2026 =
 * **Update:** SDK
@@ -254,3 +236,39 @@ This plugin bundles the following third-party JavaScript/PHP/CSS libraries.
 
 = 1.0.0 =
 * Initial Release.
+
+
+== Third-Party Libraries ==
+
+This plugin bundles the following third-party JavaScript/PHP/CSS libraries.
+
+= Font Awesome 7 =
+* **Source:** https://fontawesome.com/
+* **GitHub:** https://github.com/FortAwesome/Font-Awesome
+* **License:** MIT (for code), SIL OFL 1.1 (for fonts), CC BY 4.0 (for icons)
+* **Purpose:** Provides vector icons library for styling buttons.
+
+= AOS (Animate on Scroll) =
+* **Source:** https://michalsnik.github.io/aos/
+* **GitHub:** https://github.com/michalsnik/aos
+* **License:** MIT – https://github.com/michalsnik/aos/blob/master/LICENSE
+* **Purpose:** Provides scroll-driven entry animations for button block elements.
+
+= Freemius Lite SDK =
+* **Source:** [https://bplugins.com/](https://bplugins.com/)
+* **GitHub:** [https://github.com/bPlugins/freemius-lite-sdk](https://github.com/bPlugins/freemius-lite-sdk)
+* **License:** GPL-2.0-or-later – [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
+* **Purpose:** Provides an opt-in consent form for usage tracking and analytics to help improve the plugin. No data is sent before explicit user consent.
+* **External Services:** Communicates with `api.bplugins.com` (activation events) and `wp.freemius.com` (opt-in processing) only after user opt-in. See [bPlugins Privacy Policy](https://bplugins.com/privacy-policy) and [Freemius Privacy Policy](https://freemius.com/privacy/).
+
+= Freemius SDK =
+* **Source:** [https://freemius.com/](https://freemius.com/)
+* **GitHub:** [https://github.com/Freemius/wordpress-sdk](https://github.com/Freemius/wordpress-sdk)
+* **License:** GPLv3 – [https://github.com/Freemius/wordpress-sdk/blob/master/LICENSE.txt](https://github.com/Freemius/wordpress-sdk/blob/master/LICENSE.txt)
+* **Purpose:** Provides opt-in usage tracking and analytics to help improve the plugin.
+
+= bpl-tools =
+* Source / GitHub: https://github.com/bPlugins/bpl-tools
+* License: GPL-2.0-or-later – https://www.gnu.org/licenses/gpl-2.0.html
+* Purpose: Shared utility library providing admin dashboard components and common Gutenberg editor controls.
+* External Services: The library may connect to bPlugins, WordPress.org, and Freemius services for product data and checkout functionality. See full details: https://github.com/bPlugins/bpl-tools#external-requests--why-they-are-made
